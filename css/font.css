@@ -1,0 +1,25 @@
+/*font famile abel*/
+@font-face {
+    font-family: Abel;
+    src: url(../font/Abel/Abel-Regular.ttf);
+}
+/*font famile Anton*/
+@font-face {
+    font-family: Anton;
+    src: url(../font/Anton/Anton-Regular.ttf);
+}
+/*font famile Josefin*/
+@font-face {
+    font-family: Josefin;
+    src: url(../font/Josefin_Sans/static/JosefinSans-Regular.ttf);
+}
+/*font famile Lexend*/
+@font-face {
+    font-family: Lexend;
+    src: url(../font/Lexend_Deca/LexendDeca-Regular.ttf);
+}
+/*font famile Livvic*/
+@font-face {
+    font-family: Livvic;
+    src: url(../font/Livvic/Livvic-Regular.ttf);
+}
